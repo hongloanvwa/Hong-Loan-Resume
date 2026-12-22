@@ -24,7 +24,7 @@
       {
         "platform": "youtube",
         "icon": "/images/icon/facebook-icon.svg",
-        "link": "https://www.youtube.com/@onlyelse"
+        "link": "https://www.youtube.com/@onlyelse_"
       },
       {
         "platform": "tiktok",
@@ -41,19 +41,24 @@
   "educationData": {
     "education": [
       {
-        "title": "Sinh viên Truyền thông Đa phương tiện - 2023 - Now",
-        "description": "Học viện Phụ nữ Việt Nam. GPA: 3.42 / 4.0. Tư duy logic chặt chẽ, năng lực phân tích dữ liệu chuyên sâu và kỹ năng kiểm chứng thông tin khắt khe."
+        "title": "Truyền thông Đa phương tiện, Học viện Phụ nữ Việt Nam (2023 - 2027)",
+        "description": "Sinh viên năm cuối, chuyên ngành Thiết kế đa phương tiện. GPA 3.42 / 4.0."
       },
       {
-        "title": "Giải Nhất NCKH Sinh viên cấp Học viện - 2025",
-        "description": "Dự án Nghiên cứu Khoa học Sinh viên. Khẳng định tư duy học thuật và khả năng xử lý số liệu - yếu tố nền tảng cho công tác biên tập báo chí truyền hình."
+        "title": "Giải Khuyến khích cấp Bộ 2026, Giải Nhất NCKH Sinh viên cấp Học viện 2025",
+        "description": "Nghiên cứu khoa học về mảng văn hoá."
       },
       {
-        "title": "IELTS B2 - Tiếng Anh",
-        "description": "Đọc hiểu, biên dịch tài liệu và khai thác tin tức trực tiếp từ các nguồn báo chí quốc tế độc lập."
+        "title": "Tiếng Anh IELTS B1",
+        "description": "Đọc tài liệu và khai thác tin tức từ các nguồn báo chí nước ngoài."
       }
     ],
     "skills": [
+      {
+        "name": "AI: ChatGPT Pro, Claude Pro, Gemini Pro",
+        "icon": "/images/home/education-skill/ai-tools.svg",
+        "rating": 5
+      },
       {
         "name": "Biên kịch & Kịch bản",
         "icon": "/images/home/education-skill/bien-kich-kich-ban.png",
@@ -75,11 +80,6 @@
         "rating": 4
       },
       {
-        "name": "AI (Gemini/ChatGPT)",
-        "icon": "/images/home/education-skill/ai-gemini-chatgpt.webp",
-        "rating": 5
-      },
-      {
         "name": "Quay phim & MC",
         "icon": "/images/home/education-skill/quay-phim-mc.jpg",
         "rating": 4
@@ -94,7 +94,7 @@
       },
       {
         "title": "YouTube",
-        "href": "https://www.youtube.com/@onlyelse"
+        "href": "https://www.youtube.com/@onlyelse_"
       },
       {
         "title": "TikTok (Cổ phục)",
