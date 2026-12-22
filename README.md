@@ -1,26 +1,26 @@
-# Nguyễn Hồng Loan - Portfolio | Biên Tập Viên Thế Hệ Mới
+# Nguyễn Hồng Loan - Portfolio | Biên Tập Truyền Thông Số
 
 ![Nguyễn Hồng Loan Portfolio Banner](/images/portrait.jpg)
 
 ## 📌 Giới Thiệu Chung
 
-Đây là dự án **Portfolio Cá Nhân & Hồ Sơ Năng Lực (CV)** của **Nguyễn Hồng Loan** – Sinh viên ngành Truyền thông Đa phương tiện (Học viện Phụ nữ Việt Nam) và hiện là **Cộng tác viên Biên tập viên VTV**.
+Đây là dự án **Portfolio Cá Nhân & Hồ Sơ Năng Lực (CV)** của **Nguyễn Hồng Loan** – Sinh viên ngành Truyền thông Đa phương tiện (Học viện Phụ nữ Việt Nam) và là **Cộng tác viên Biên tập viên tại VTV5** từ tháng 7/2026.
 
 * **Persona**: Nguyễn Hồng Loan - Biên tập viên Truyền hình & Sáng tạo nội dung Đa phương tiện.
-* **Core Concept**: *"Biên tập viên thế hệ mới"* – Sự giao thoa giữa **Văn hóa truyền thống** (nghiên cứu học thuật, báo chí chuẩn mực) và **Truyền thông số/Đa phương tiện** (tư duy nội dung ngắn viral, thuật toán TikTok/Reels, vlogs cinematic).
+* **Core Concept**: *"Biên tập truyền thông số"* – Sự giao thoa giữa **Văn hóa truyền thống** (nghiên cứu học thuật, báo chí chuẩn mực) và **Truyền thông số/Đa phương tiện** (tư duy nội dung ngắn viral, thuật toán TikTok/Reels, vlogs cinematic).
 * **Tone & Voice**: Chuyên nghiệp, sáng tạo, truyền cảm hứng nhưng giữ vững sự chuẩn mực của ngành Báo chí - Truyền hình.
 
 ---
 
 ## 🌟 Điểm Nổi Bật & Thành Tích
 
-* 🏆 **Giải Nhất Nghiên cứu Khoa học Sinh viên cấp Học viện (2025)**: Đề tài về văn hóa truyền thống, khẳng định năng lực nghiên cứu và tư duy học thuật.
+* 🏆 **Giải Khuyến khích cấp Bộ (2026), Giải Nhất NCKH Sinh viên cấp Học viện (2025)**: Nghiên cứu về mảng văn hoá.
 * 🎓 **Học vấn xuất sắc**: GPA **3.42 / 4.0** (Xếp loại Giỏi) - Ngành Truyền thông Đa phương tiện, Học viện Phụ nữ Việt Nam.
-* 🌐 **Ngoại ngữ**: Chứng chỉ Tiếng Anh **IELTS B2**, có khả năng nghiên cứu và khai thác tư liệu báo chí quốc tế.
-* 📺 **Kinh nghiệm báo chí truyền hình**: Từng thực tập tại **Đài Phát thanh & Truyền hình Bắc Giang** (nay là Đài PT&TH Bắc Ninh), trực tiếp tác nghiệp ảnh hiện trường, dựng phóng sự và phỏng vấn nhân vật.
+* 🌐 **Ngoại ngữ**: Tiếng Anh **IELTS B1**.
+* 📺 **VTV5 (từ 07/2026)**: quản lý fanpage "Quét mã nguồn cội", làm E-magazine, tham gia tổ chủ nhiệm và làm nội dung số cho phim sitcom "Mặt trời treo đỉnh núi".
+* 🎙️ **Thực tập sinh** tại **Đài Phát thanh & Truyền hình Bắc Giang** (nay là Đài PT&TH Bắc Ninh), tham gia tác nghiệp ảnh hiện trường, phóng sự và phỏng vấn nhân vật.
 * 🚀 **Sáng tạo nội dung số**: 
-  * Kênh TikTok cá nhân & các kênh văn hóa thu hút **20K+ Followers**, **1.5M+ Likes**.
-  * Dựng video tiếp thị thị trường cho thương hiệu thể thao đạt **Top 3 doanh thu ngành hàng Pickleball** trên TikTok Shop.
+  * Kênh TikTok cá nhân đạt **21K followers**, **1.6M lượt thích**.
 
 ---
 
@@ -67,11 +67,11 @@ Mọi cập nhật thông tin cá nhân hoặc bổ sung tác phẩm mới thự
 
 ```mermaid
 graph TD
-    A[Bước 1: Chuẩn bị Thông tin & Hình ảnh] --> B[Bước 2: Cập nhật JSON trong folder /data]
+    A[Bước 1: Chuẩn bị Thông tin & Hình ảnh] --> B[Bước 2: Cập nhật nội dung trong src/App.tsx]
     B --> C[Bước 3: Biên dịch & Kiểm tra Responsive]
 ```
 
-1. **Thêm dữ liệu vào `data/page-data.json` hoặc `data/work-data.json`**:
+1. **Sửa nội dung trong `src/App.tsx`** (trang lấy nội dung từ các mảng `PROJECTS`, `EXPERIENCES`, `EDUCATION`, `AWARDS` và mục `#vtv5`; file JSON trong `data/` chỉ để tham khảo). File CV PDF tạo từ `cv/CV-Nguyen-Hong-Loan.html`:
    * **Projects**: Bổ sung tên dự án, vai trò, đường dẫn hình ảnh (`/images/work/...`), liên kết xem trực tiếp (Google Drive / TikTok / YouTube / Facebook).
    * **Hình ảnh**: Đặt ảnh mới trong thư mục `/images/work/` tương ứng.
 2. **Kiểm tra hiển thị**:
@@ -122,7 +122,7 @@ Dự án đã được tích hợp sẵn **GitHub Actions Workflow** tự độn
 * 🎵 **TikTok Cá Nhân**: [@nghongloan](https://www.tiktok.com/@nghongloan)
 * 📚 **TikTok Dự Án Văn Học**: [@chuyen.hoc.van](https://www.tiktok.com/@chuyen.hoc.van)
 * 👘 **TikTok Dự Án Cổ Phục**: [@moiphoxuaao](https://www.tiktok.com/@moiphoxuaao)
-* 🔴 **YouTube**: [@onlyelse](https://www.youtube.com/@onlyelse)
+* 🔴 **YouTube**: [@onlyelse_](https://www.youtube.com/@onlyelse_)
 
 ---
 *© 2026 Nguyễn Hồng Loan. All rights reserved.*

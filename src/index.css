@@ -27,6 +27,11 @@
   display: inline-block;
 }
 
+/* bấm từ menu: chừa khoảng thở dưới thanh menu cố định */
+section[id] {
+  scroll-margin-top: 1.5rem;
+}
+
 @media print {
   body {
     color: #000 !important;
